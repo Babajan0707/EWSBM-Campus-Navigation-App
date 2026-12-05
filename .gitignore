@@ -1,0 +1,21 @@
+# Gradle & Android build outputs
+.gradle/
+build/
+app/build/
+*.apk
+*.aab
+*.ap_
+*.dex
+
+# Local SDK & IDE configuration
+local.properties
+.idea/
+*.iml
+
+# Python bytecode & test caches
+__pycache__/
+*.py[cod]
+.pytest_cache/
+
+# macOS Finder metadata
+.DS_Store

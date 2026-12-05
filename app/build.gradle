@@ -1,0 +1,36 @@
+plugins {
+    id 'com.android.application'
+    id 'com.chaquo.python'
+}
+
+android {
+    namespace 'com.example.collegenavigation'
+    compileSdk 35
+
+    defaultConfig {
+        applicationId 'com.example.collegenavigation'
+        minSdk 24
+        targetSdk 35
+        versionCode 1
+        versionName '1.0'
+
+        ndk {
+            abiFilters 'armeabi-v7a', 'arm64-v8a', 'x86_64'
+        }
+    }
+}
+
+chaquopy {
+    defaultConfig {
+        version '3.9'
+        buildPython '/usr/bin/python3'
+        staticProxy(
+            'splash_screen',
+            'main_screen',
+            'map_screen',
+            'route_screen',
+            'feature_screen',
+            'place_detail_screen'
+        )
+    }
+}
